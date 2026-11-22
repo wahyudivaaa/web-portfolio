@@ -2177,6 +2177,13 @@ section[id] {
     justify-content: center;
   }
 
+  /* The pill override sets align-self:flex-start for the left-aligned
+     desktop copy; in the centered mobile/tablet layout that pins the
+     pill to the left edge — re-center it with the rest of the copy. */
+  .hero-copy .hero-socials {
+    align-self: center;
+  }
+
   .hero-visual .hero-avatar-bubble {
     width: 210px;
     height: 210px;
