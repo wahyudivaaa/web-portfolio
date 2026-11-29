@@ -240,9 +240,9 @@ export default function Home() {
                 <p>
                   My name is I Putu Wahyu Diva Kumuda, but you can call me
                   Wahyu or Yudip. I was born on 15 June 2004, making me{" "}
-                  <AgeText /> today. Currently, I am pursuing a degree in
-                  Informatics Engineering while working as a Full Stack
-                  Developer.
+                  <AgeText /> today. I recently graduated with a
+                  Bachelor&apos;s degree in Informatics Engineering (S.Kom.),
+                  and I work as a Full Stack Developer.
                 </p>
                 <ScrubText
                   className="about-scrub"
@@ -404,7 +404,7 @@ export default function Home() {
                     <div>
                       <h3 className="timeline-role">Primakara University</h3>
                       <p className="timeline-org">
-                        Bachelor of Informatics Engineering
+                        Bachelor of Informatics Engineering (S.Kom.)
                       </p>
                     </div>
                     <span className="timeline-period">Sep 2022 — Jul 2026</span>
